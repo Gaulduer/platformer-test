@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cuetfkgk6u7of"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_61pub"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_lgp48"]
+
+[node name="Node3D" type="Node3D" unique_id=1252580865]
+
+[node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=315230762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+physics_material_override = SubResource("PhysicsMaterial_61pub")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D" unique_id=2066509409]
+transform = Transform3D(50, 0, 0, 0, 1, 0, 0, 0, 50, 0, 0, 0)
+mesh = SubResource("BoxMesh_lgp48")
